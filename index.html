@@ -276,11 +276,12 @@
     background:rgba(18,32,47,.85);border:1px solid var(--border);border-left:4px solid var(--accent2);
     border-radius:var(--radius);padding:18px;margin-bottom:16px;box-shadow:var(--shadow);
   }
-  .img-grid{display:grid;gap:14px;grid-template-columns:1fr;max-width:500px;margin:0 auto}
+  .img-grid{display:grid;gap:14px;grid-template-columns:1fr;max-width:500px;margin:0 auto;justify-items:center}
   .img-slot{
     background:var(--bg3);border-radius:25px;overflow:hidden;
-    display:flex;align-items:center;justify-content:center;aspect-ratio:2010/1250;
+    display:flex;align-items:center;justify-content:center;
   }
+  .img-slot.weapon-slot{aspect-ratio:1/1;max-width:420px;width:100%;min-height:0;}
   .img-slot img{width:100%;height:100%;object-fit:contain}
   .img-placeholder{color:var(--text2);font-size:.82rem;font-weight:700;text-align:center;padding:12px}
   .img-locked{
@@ -582,7 +583,7 @@ Promise.all([
   fetch('maps.json').then(r=>{ if(!r.ok) throw new Error('maps'); return r.json(); })
 ]).then(_initGame).catch(_showLoadError);
 
-const MODES = ['classic','gear','fact','voiceline','emoji','image','model','map'];
+const MODES = ['classic','gear','fact','voiceline','emoji','image','weapon','model','map'];
 const MODE_META = {
   classic:   {label:'Classic',   emoji:'🔃', color:'#27ae60'},
   gear:      {label:'Gear',      emoji:'⚙️', color:'#e67e22'},
@@ -590,10 +591,11 @@ const MODE_META = {
   voiceline: {label:'Voiceline', emoji:'🔊', color:'#3498db'},
   emoji:     {label:'Emoji',     emoji:'🧐', color:'#9b59b6'},
   image:     {label:'Image',     emoji:'🖼️', color:'#e74c3c'},
+  weapon:    {label:'Weapon',    emoji:'🔫', color:'#f39c12'},
   model:     {label:'3D Model',  emoji:'🧊', color:'#8e44ad'},
   map:       {label:'Map',       emoji:'🗺️', color:'#16a085'},
 };
-const SEEDS = {classic:1337,gear:5512,fact:4721,voiceline:9203,emoji:6614,image:2958,model:3819,map:7731};
+const SEEDS = {classic:1337,gear:5512,fact:4721,voiceline:9203,emoji:6614,image:2958,weapon:4201,model:3819,map:7731};
 const GEAR_LABELS = {'1':'Gadget 1','2':'Gadget 2','3':'Star Power 1','4':'Star Power 2','5':'Hypercharge'};
 
 const COL_GROUPS = [
@@ -672,7 +674,7 @@ function getDailyCols(){
 
 
 /* No-repeat windows per mode (in days) */
-const NO_REPEAT={classic:30,gear:30,fact:30,voiceline:30,emoji:30,image:30,model:3,map:7};
+const NO_REPEAT={classic:30,gear:30,fact:30,voiceline:30,emoji:30,image:30,weapon:7,model:10,map:7};
 
 function _buildPools(){
   const all=Object.keys(BRAWLERS);
@@ -683,6 +685,7 @@ function _buildPools(){
     voiceline:all.filter(b=>BRAWLERS[b].Voicelines?.length>0),
     emoji:   all.filter(b=>BRAWLERS[b].Emojis?.length>0),
     image:   all.filter(b=>BRAWLERS[b].Images),
+    weapon:  all.filter(b=>BRAWLERS[b].Weapon!==undefined&&Object.keys(BRAWLERS[b].Weapon).length>0),
     model:   all.filter(b=>BRAWLERS[b].Model&&Object.keys(BRAWLERS[b].Model).length>0),
     map:     Object.keys(MAPS),
   };
@@ -910,7 +913,14 @@ function loadState(){
     S=raw;
     if(!S.state)S.state='normal';
     if(!S.infinite)S.infinite={};
-    MODES.forEach(m=>{if(S.modes[m].hintsOn===undefined)S.modes[m].hintsOn=true});
+    if(!S.modes)S.modes={};
+    MODES.forEach(m=>{
+      if(!S.modes[m])S.modes[m]={guesses:[],won:false,wrong:0,hintsOn:true};
+      else if(S.modes[m].hintsOn===undefined)S.modes[m].hintsOn=true;
+      if(!Array.isArray(S.modes[m].guesses))S.modes[m].guesses=[];
+      if(typeof S.modes[m].won!=='boolean')S.modes[m].won=false;
+      if(typeof S.modes[m].wrong!=='number')S.modes[m].wrong=0;
+    });
   }
   let sr=null;
   try{sr=JSON.parse(localStorage.getItem('brawldle_streaks'))}catch(e){}
@@ -964,6 +974,7 @@ function _infPool(mode){
   else if(mode==='voiceline')pool=all.filter(b=>BRAWLERS[b].Voicelines?.length>0);
   else if(mode==='emoji')pool=all.filter(b=>BRAWLERS[b].Emojis?.length>0);
   else if(mode==='image')pool=all.filter(b=>BRAWLERS[b].Images);
+  else if(mode==='weapon')pool=all.filter(b=>BRAWLERS[b].Weapon&&Object.keys(BRAWLERS[b].Weapon).length>0);
   else if(mode==='model')pool=all.filter(b=>BRAWLERS[b].Model&&Object.keys(BRAWLERS[b].Model).length>0);
   else if(mode==='map')pool=Object.keys(MAPS);
   return seededShuffle([...pool],dayIndex()*31337^(MODES.indexOf(mode)*0x9e3779b9>>>0));
@@ -972,9 +983,31 @@ function _getIM(mode){
   if(!S.infinite)S.infinite={};const di=dayIndex();
   /* Only (re)build pool if BRAWLERS/MAPS are loaded */
   const poolReady=Object.keys(BRAWLERS).length>0;
-  if((!S.infinite[mode]||S.infinite[mode]._di!==di)&&poolReady)
+
+  const isValidEntry=(m,b)=>{
+    if(m==='classic')return !!BRAWLERS[b].Stats;
+    if(m==='gear')return BRAWLERS[b].Gears&&Object.keys(BRAWLERS[b].Gears).length>0;
+    if(m==='fact')return BRAWLERS[b].Fact&&BRAWLERS[b].Fact.length>0;
+    if(m==='voiceline')return BRAWLERS[b].Voicelines&&BRAWLERS[b].Voicelines.length>0;
+    if(m==='emoji')return BRAWLERS[b].Emojis&&BRAWLERS[b].Emojis.length>0;
+    if(m==='image')return !!BRAWLERS[b].Images;
+    if(m==='weapon')return BRAWLERS[b].Weapon&&Object.keys(BRAWLERS[b].Weapon).length>0;
+    if(m==='model')return BRAWLERS[b].Model&&Object.keys(BRAWLERS[b].Model).length>0;
+    if(m==='map')return !!MAPS[b];
+    return false;
+  };
+
+  let needRebuild = poolReady && (!S.infinite[mode] || S.infinite[mode]._di!==di);
+  // If pool exists but contains invalid entries (saved before data existed), rebuild it
+  if(poolReady && S.infinite[mode] && Array.isArray(S.infinite[mode].pool)){
+    const bad = S.infinite[mode].pool.some(b=>!isValidEntry(mode,b));
+    if(bad) needRebuild = true;
+  }
+
+  if(needRebuild && poolReady){
     S.infinite[mode]={_di:di,pool:_infPool(mode),idx:0,guesses:[],wrong:0,totalWrong:0,hintsOn:true,resetGuessesNext:false};
-  if(!S.infinite[mode])S.infinite[mode]={_di:di,pool:[],idx:0,guesses:[],wrong:0,totalWrong:0,hintsOn:true,resetGuessesNext:false};
+  }
+  if(!S.infinite[mode])S.infinite[mode]={pool:[],idx:0,guesses:[],wrong:0,totalWrong:0,hintsOn:true,resetGuessesNext:false};
   return S.infinite[mode];
 }
 function getModeSt(mode){
@@ -1028,9 +1061,8 @@ function _guessInfinite(mode,name){
       im.totalWrong += im.wrong;
       im.idx++;
       im.wrong=0;
-      im.guesses=[];  /* Clear immediately for table reset */
       im.hintsOn=true;
-      im.resetGuessesNext=false;  /* Already cleared guesses */
+      im.resetGuessesNext=true;  /* Clear previous round before the next guess */
     }
     saveState();  /* Save before creating UI */
     
@@ -1062,6 +1094,8 @@ function _guessInfinite(mode,name){
           const allDone=[..._classicAnims.values()].every(a=>a.done);
           if(!allDone){setTimeout(_waitAllDone,50);return;}
           if(S.activeMode!==mode)return;
+          /* Clear guesses immediately so table resets after victory */
+          im.guesses=[]; im.wrong=0; im.resetGuessesNext=false; im.hintsOn=true;
           /* Clear animations for fresh table on next round */
           _classicAnims.clear();
           const banner=document.getElementById('classic-banner');
@@ -1348,7 +1382,7 @@ function winBanner(mode){
   if(ms.won){
     const next=getNextMode(mode);
     const allWon=allNormalWon();
-    const infBtn=allWon&&!next?`<button class="inf-entry-btn" onclick="enterInfinite()">Want more? Eat wasabi 🌶️</button>`:'';
+    const infBtn=allWon&&!next?`<button class="inf-entry-btn" onclick="enterInfinite()">Want more? Eat wasabi and go infinite 🌶️</button>`:'';
     const btn=next?`<button class="next-btn" onclick="switchMode('${next}')">Next Game → ${MODE_META[next].emoji} ${MODE_META[next].label}</button>`:infBtn;
     return`<div class="banner banner-win"><h2>🎉 Correct!</h2>
       <p>${label} <strong>${esc(a)}</strong> — found in ${ms.guesses.length} guess${ms.guesses.length>1?'es':''}!</p>${btn}</div>`;
@@ -1375,6 +1409,7 @@ function buildClassic(){
   </div>
   <div class="rotation-info">📊 Today's stats: <b>${rotCols.join('</b> · <b>')}</b></div>`;
   h+=`<div id="classic-banner">${winBanner('classic')}</div>`;
+  if(S.state==='infinite'){const _im=_getIM('classic');if(_im.idx<_im.pool.length&&_im.pool.length>0)h+=`<div class="inf-progress">🌶️ <span>${_im.idx}</span>/${_im.pool.length}</div>`;}
   h+=searchBox('classic');
   
 
@@ -1400,8 +1435,6 @@ function buildClassic(){
 
     h+=`<div class="table-outer"><div class="table-wrap" id="ctw"><table class="stats-table"><thead><tr><th>Brawler</th>${thCells.join('')}</tr></thead><tbody>${rows.join('')}</tbody></table></div></div>`;
   }
-  if(S.state==='infinite'){const _im=_getIM('classic');if(_im.idx<_im.pool.length&&_im.pool.length>0)h+=`<div class="inf-progress">🌶️ <span>${_im.idx}</span>/${_im.pool.length}</div>`;}
-
   if(S.state==='infinite')h+=correctGuessList('classic');
   return h;
 }
@@ -1577,11 +1610,43 @@ function buildImage(){
     ${showBoth
       ?`<div><div class="img-slot">${slot(second)}</div><div class="img-label">${second}</div></div>`
       :!ms.won
-        ?`<div class="img-locked">🔒<br>${Math.max(0,3-w)} wrong to reveal 2nd image</div>`:''}
+        ?`<div><div class="img-slot"><div class="img-locked">🔒<br>${Math.max(0,3-w)} wrong to reveal 2nd image</div></div><div class="img-label">${second}</div></div>`:''}
   </div></div>`;
   html+=searchBox('image');
   html+=guessList('image');
   if(S.state==='infinite')html+=correctGuessList('image');
+  return html;
+}
+
+function buildWeapon(){
+  const ms=getModeSt('weapon');
+  let a=getAnswer('weapon');
+  /* In infinite mode, if all found, show last brawler */
+  if(!a&&S.state==='infinite'){const im=_getIM('weapon');if(im.idx>=im.pool.length&&im.pool.length>0)a=im.pool[im.pool.length-1];}
+  const weapon=BRAWLERS[a]?.Weapon||{};
+  const w=ms.wrong;
+  const stageKeys = ms.won ? ['0','3','2','1'] : w>=5 ? ['3','2','1'] : w>=3 ? ['2','1'] : ['1'];
+  const stage = stageKeys.find(k=>weapon[k]!==undefined && weapon[k]!==null) || '1';
+  const src = imgSrc(weapon[stage]);
+  const imgHtml = src
+    ? pmImg(src,'ans-img','onerror="this.style.display=\'none\';this.nextSibling&&(this.nextSibling.style.display=\'flex\')"') +
+        `<div class="img-placeholder" style="display:none">🖼️ Not found</div>`
+    : `<div class="img-placeholder">No weapon image available.</div>`;
+  const stageLabel = ms.won ? 'Weapon revealed' : `Weapon ${stage}`;
+
+  let html=`<div class="mode-header">
+    <div class="mode-title">🔫 Weapon</div>
+    ${w>0?`<div class="wrong-badge">❌ ${w} wrong</div>`:''}
+  </div>`;
+  html+=winBanner('weapon');
+  if(S.state==='infinite'){const _im=_getIM('weapon');if(_im.idx<_im.pool.length&&_im.pool.length>0)html+=`<div class="inf-progress">🌶️ <span>${_im.idx}</span>/${_im.pool.length}</div>`;}
+  html+=`<div class="img-card"><div class="img-grid"><div><div class="img-slot weapon-slot">${imgHtml}</div><div class="img-label">${stageLabel}</div>
+    ${!ms.won?`<div class="model-hint" style="margin-top:4px;opacity:.7">${w<3?`Improves at <b>3</b> and <b>5</b> wrong guesses`:w<5?`Improves at <b>5</b> wrong guesses`:`Final stage — full weapon`}</div>`:''}
+  </div></div></div>`;
+  
+  html+=searchBox('weapon');
+  html+=guessList('weapon');
+  if(S.state==='infinite')html+=correctGuessList('weapon');
   return html;
 }
 
@@ -1701,6 +1766,7 @@ function render(){
     case'voiceline': content=buildVoiceline();break;
     case'emoji':     content=buildEmoji();break;
     case'image':     content=buildImage();break;
+    case'weapon':    content=buildWeapon();break;
     case'model':     content=buildModel();break;
     case'map':       content=buildMap();break;
   }
@@ -1779,6 +1845,7 @@ function validPool(mode){
   if(mode==='emoji')     return all.filter(b=>BRAWLERS[b].Emojis&&BRAWLERS[b].Emojis.length>0);
   if(mode==='gear')      return all.filter(b=>BRAWLERS[b].Gears&&Object.keys(BRAWLERS[b].Gears).length>0);
   if(mode==='image')     return all.filter(b=>BRAWLERS[b].Images);
+  if(mode==='weapon')    return all.filter(b=>BRAWLERS[b].Weapon!==undefined);
   if(mode==='model')     return all.filter(b=>'Model' in (BRAWLERS[b]||{}));
   if(mode==='map')       return Object.keys(MAPS);
   return all.filter(b=>BRAWLERS[b].Stats); // classic + default
