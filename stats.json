@@ -8,11 +8,11 @@
             "buffies": true,
             "passive_ability": false,
             "projectiles": 5,
-            "damage_per_projectile": 600,
-            "full_damage": 3000,
+            "damage_per_projectile": 680,
+            "full_damage": 3400,
             "ammo": 3,
             "damage_type": "spread",
-            "mvt": 770,
+            "mvt": 800,
             "gadget_cd": {
                 "1": 16,
                 "2": 18
@@ -90,7 +90,7 @@
             "full_damage": 1920,
             "ammo": 3,
             "damage_type": "pierce",
-            "mvt": 720,
+            "mvt": 750,
             "gadget_cd": {
                 "1": 13,
                 "2": 14
@@ -152,7 +152,7 @@
             "full_damage": 4320,
             "ammo": 3,
             "damage_type": "spread",
-            "mvt": 720,
+            "mvt": 750,
             "gadget_cd": {
                 "1": 15,
                 "2": 17
@@ -228,7 +228,7 @@
             "full_damage": 4400,
             "ammo": 3,
             "damage_type": "spread",
-            "mvt": 770,
+            "mvt": 800,
             "gadget_cd": {
                 "1": 18,
                 "2": 20
@@ -241,7 +241,7 @@
             "range": 5.33,
             "reload_speed": 1.6,
             "release": 2017,
-            "nb_skins": 17
+            "nb_skins": 20
         },
         "Gears" : {
             "1": "bull/gd1.png",
@@ -312,13 +312,13 @@
             "full_damage": 3712,
             "ammo": 3,
             "damage_type": "splash",
-            "mvt": 720,
+            "mvt": 750,
             "gadget_cd": {
-                "1": 20,
+                "1": 22,
                 "2": 22
             },
             "ult_charge": 4,
-            "hc_multiplier": 45,
+            "hc_multiplier": 32,
             "class": "marksman",
             "rarity": "rare",
             "world": "tomorroworld",
@@ -383,17 +383,17 @@
             "gender": "male",
             "hp": 13000,
             "hitbox": 145,
-            "buffies": false,
+            "buffies": true,
             "passive_ability": true,
             "projectiles": 4,
             "damage_per_projectile": 760,
             "full_damage": 3040,
             "ammo": 3,
             "damage_type": "pierce",
-            "mvt": 770,
+            "mvt": 800,
             "gadget_cd": {
-                "1": 14,
-                "2": 13
+                "1": 15,
+                "2": 20
             },
             "ult_charge": 2.75,
             "hc_multiplier": 30,
@@ -473,7 +473,7 @@
             "full_damage": 3200,
             "ammo": 3,
             "damage_type": "splash",
-            "mvt": 720,
+            "mvt": 750,
             "gadget_cd": {
                 "1": 18,
                 "2": 17
@@ -486,7 +486,7 @@
             "range": 7.33,
             "reload_speed": 2,
             "release": 2017,
-            "nb_skins": 12
+            "nb_skins": 13
         },
         "Gears" : {
             "1": "barley/gd1.png",
@@ -542,19 +542,19 @@
             "gender": "male",
             "hp": 8000,
             "hitbox": 120,
-            "buffies": false,
+            "buffies": true,
             "passive_ability": false,
             "projectiles": 1,
             "damage_per_projectile": 1520,
             "full_damage": 1520,
             "ammo": 3,
             "damage_type": "pierce",
-            "mvt": 720,
+            "mvt": 750,
             "gadget_cd": {
                 "1": 20,
-                "2": 18
+                "2": 24
             },
-            "ult_charge": 4,
+            "ult_charge": 5,
             "hc_multiplier": 40,
             "class": "support",
             "rarity": "rare",
@@ -562,7 +562,7 @@
             "range": 7,
             "reload_speed": 1.6,
             "release": 2017,
-            "nb_skins": 15
+            "nb_skins": 18
         },
         "Gears" : {
             "1": "poco/gd1.png",
@@ -632,7 +632,7 @@
             "full_damage": 3000,
             "ammo": 3,
             "damage_type": "pierce",
-            "mvt": 770,
+            "mvt": 800,
             "gadget_cd": {
                 "1": 13,
                 "2": 14
@@ -645,7 +645,7 @@
             "range": 3.67,
             "reload_speed": 1,
             "release": 2019,
-            "nb_skins": 10
+            "nb_skins": 13
         },
         "Gears" : {
             "1": "rosa/gd1.png",
@@ -709,7 +709,7 @@
             "full_damage": 2120,
             "ammo": 3,
             "damage_type": "single",
-            "mvt": 720,
+            "mvt": 750,
             "gadget_cd": {
                 "1": 15,
                 "2": 11
@@ -722,7 +722,7 @@
             "range": 9,
             "reload_speed": 1.8,
             "release": 2017,
-            "nb_skins": 17
+            "nb_skins": 18
         },
         "Gears" : {
             "1": "jessie/gd1.png",
@@ -787,7 +787,7 @@
             "full_damage": 3200,
             "ammo": 3,
             "damage_type": "splash",
-            "mvt": 770,
+            "mvt": 800,
             "gadget_cd": {
                 "1": 12,
                 "2": 23
@@ -865,7 +865,7 @@
             "full_damage": 4080,
             "ammo": 3,
             "damage_type": "splash",
-            "mvt": 720,
+            "mvt": 750,
             "gadget_cd": {
                 "1": 15,
                 "2": 15
@@ -927,7 +927,7 @@
             "full_damage": 4080,
             "ammo": 3,
             "damage_type": "spread",
-            "mvt": 580,
+            "mvt": 600,
             "gadget_cd": {
                 "1": 18,
                 "2": 18
@@ -1002,9 +1002,9 @@
             "full_damage": 3200,
             "ammo": 3,
             "damage_type": "spread",
-            "mvt": 720,
+            "mvt": 750,
             "gadget_cd": {
-                "1": 19,
+                "1": 22,
                 "2": 17
             },
             "ult_charge": 3,
@@ -1085,7 +1085,7 @@
             "full_damage": 4800,
             "ammo": 3,
             "damage_type": "spread",
-            "mvt": 770,
+            "mvt": 800,
             "gadget_cd": {
                 "1": 12,
                 "2": 15
@@ -1167,7 +1167,7 @@
             "full_damage": 1960,
             "ammo": 3,
             "damage_type": "single",
-            "mvt": 720,
+            "mvt": 750,
             "gadget_cd": {
                 "1": 18,
                 "2": 15
@@ -1180,7 +1180,7 @@
             "range": 8.67,
             "reload_speed": 2,
             "release": 2018,
-            "nb_skins": 13
+            "nb_skins": 14
         },
         "Gears" : {
             "1": "penny/gd1.png",
@@ -1237,7 +1237,7 @@
             "full_damage": 3280,
             "ammo": 1,
             "damage_type": "pierce",
-            "mvt": 720,
+            "mvt": 750,
             "gadget_cd": {
                 "1": 17,
                 "2": 19
@@ -1311,7 +1311,7 @@
             "full_damage": 2480,
             "ammo": 3,
             "damage_type": "splash",
-            "mvt": 770,
+            "mvt": 800,
             "gadget_cd": {
                 "1": 15,
                 "2": 11
@@ -1383,19 +1383,19 @@
             "gender": "male",
             "hp": 6600,
             "hitbox": 120,
-            "buffies": false,
+            "buffies": true,
             "passive_ability": false,
             "projectiles": 1,
             "damage_per_projectile": 2160,
             "full_damage": 2160,
             "ammo": 3,
             "damage_type": "single",
-            "mvt": 720,
+            "mvt": 750,
             "gadget_cd": {
                 "1": 16,
-                "2": 10
+                "2": 26
             },
-            "ult_charge": 4,
+            "ult_charge": 5,
             "hc_multiplier": 35,
             "class": "support",
             "rarity": "super_rare",
@@ -1469,11 +1469,11 @@
             "buffies": true,
             "passive_ability": false,
             "projectiles": 3,
-            "damage_per_projectile": 1280,
-            "full_damage": 3840,
+            "damage_per_projectile": 1400,
+            "full_damage": 4200,
             "ammo": 3,
             "damage_type": "splash",
-            "mvt": 720,
+            "mvt": 750,
             "gadget_cd": {
                 "1": 19,
                 "2": 8
@@ -1560,7 +1560,7 @@
             "full_damage": 3360,
             "ammo": 3,
             "damage_type": "pierce",
-            "mvt": 720,
+            "mvt": 750,
             "gadget_cd": {
                 "1": 19,
                 "2": 16
@@ -1573,7 +1573,7 @@
             "range": 6.67,
             "reload_speed": 2,
             "release": 2019,
-            "nb_skins": 14
+            "nb_skins": 16
         },
         "Gears" : {
             "1": "emz/gd1.png",
@@ -1643,7 +1643,7 @@
             "full_damage": 2160,
             "ammo": 3,
             "damage_type": "spread",
-            "mvt": 720,
+            "mvt": 750,
             "gadget_cd": {
                 "1": 20,
                 "2": 16
@@ -1725,7 +1725,7 @@
             "full_damage": 3600,
             "ammo": 3,
             "damage_type": "single",
-            "mvt": 720,
+            "mvt": 750,
             "gadget_cd": {
                 "1": 18,
                 "2": 18
@@ -1808,7 +1808,7 @@
             "full_damage": 8100,
             "ammo": 3,
             "damage_type": "spread",
-            "mvt": 720,
+            "mvt": 750,
             "gadget_cd": {
                 "1": 12,
                 "2": 17
@@ -1821,7 +1821,7 @@
             "range": 9,
             "reload_speed": 1.3,
             "release": 2017,
-            "nb_skins": 8
+            "nb_skins": 9
         },
         "Gears" : {
             "1": "pam/gd1.png",
@@ -1885,7 +1885,7 @@
             "full_damage": 2320,
             "ammo": 3,
             "damage_type": "pierce",
-            "mvt": 770,
+            "mvt": 800,
             "gadget_cd": {
                 "1": 16,
                 "2": 20
@@ -1947,7 +1947,7 @@
             "full_damage": 2800,
             "ammo": 3,
             "damage_type": "pierce",
-            "mvt": 820,
+            "mvt": 855,
             "gadget_cd": {
                 "1": 20,
                 "2": 21
@@ -1960,7 +1960,7 @@
             "range": 3.67,
             "reload_speed": 0.8,
             "release": 2019,
-            "nb_skins": 13
+            "nb_skins": 18
         },
         "Gears" : {
             "1": "bibi/gd1.png",
@@ -2030,10 +2030,10 @@
             "full_damage": 1600,
             "ammo": 1,
             "damage_type": "single",
-            "mvt": 720,
+            "mvt": 750,
             "gadget_cd": {
                 "1": 20,
-                "2": 24
+                "2": 20
             },
             "ult_charge": 4,
             "hc_multiplier": 40,
@@ -2110,16 +2110,16 @@
             "gender": "male",
             "hp": 8000,
             "hitbox": 120,
-            "buffies": false,
+            "buffies": true,
             "passive_ability": false,
             "projectiles": 6,
             "damage_per_projectile": 600,
             "full_damage": 2400,
             "ammo": 3,
             "damage_type": "spread",
-            "mvt": 720,
+            "mvt": 750,
             "gadget_cd": {
-                "1": 20,
+                "1": 26,
                 "2": 21
             },
             "ult_charge": 3.75,
@@ -2194,7 +2194,7 @@
             "full_damage": 4800,
             "ammo": 3,
             "damage_type": "spread",
-            "mvt": 720,
+            "mvt": 750,
             "gadget_cd": {
                 "1": 13,
                 "2": 17
@@ -2268,12 +2268,12 @@
             "full_damage": 1100,
             "ammo": 3,
             "damage_type": "single",
-            "mvt": 720,
+            "mvt": 750,
             "gadget_cd": {
                 "1": 22,
                 "2": 17
             },
-            "ult_charge": 5,
+            "ult_charge": 4,
             "hc_multiplier": 27,
             "class": "damage_dealer",
             "rarity": "epic",
@@ -2352,7 +2352,7 @@
             "full_damage": 2160,
             "ammo": 3,
             "damage_type": "pierce",
-            "mvt": 820,
+            "mvt": 855,
             "gadget_cd": {
                 "1": 18,
                 "2": 17
@@ -2429,11 +2429,11 @@
             "buffies": false,
             "passive_ability": false,
             "projectiles": 1,
-            "damage_per_projectile": 2080,
-            "full_damage": 2080,
+            "damage_per_projectile": 2280,
+            "full_damage": 2280,
             "ammo": 3,
             "damage_type": "single",
-            "mvt": 720,
+            "mvt": 750,
             "gadget_cd": {
                 "1": 20,
                 "2": 14
@@ -2512,10 +2512,10 @@
             "full_damage": 5040,
             "ammo": 3,
             "damage_type": "spread",
-            "mvt": 720,
+            "mvt": 750,
             "gadget_cd": {
                 "1": 20,
-                "2": 15
+                "2": 18
             },
             "ult_charge": 1.67,
             "hc_multiplier": 30,
@@ -2525,7 +2525,7 @@
             "range": 8.33,
             "reload_speed": 1.7,
             "release": 2021,
-            "nb_skins": 11
+            "nb_skins": 12
         },
         "Gears" : {
             "1": "griff/gd1.png",
@@ -2590,12 +2590,12 @@
             "full_damage": 1600,
             "ammo": 3,
             "damage_type": "pierce",
-            "mvt": 720,
+            "mvt": 750,
             "gadget_cd": {
                 "1": 13,
                 "2": 8
             },
-            "ult_charge": 6,
+            "ult_charge": 8,
             "hc_multiplier": 35,
             "class": "tank",
             "rarity": "epic",
@@ -2603,7 +2603,7 @@
             "range": 4.67,
             "reload_speed": 1.4,
             "release": 2021,
-            "nb_skins": 11
+            "nb_skins": 12
         },
         "Gears" : {
             "1": "ash/gd1.png",
@@ -2672,7 +2672,7 @@
             "full_damage": 3360,
             "ammo": 3,
             "damage_type": "spread",
-            "mvt": 720,
+            "mvt": 750,
             "gadget_cd": {
                 "1": 11,
                 "2": 17
@@ -2750,7 +2750,7 @@
             "full_damage": 2080,
             "ammo": 3,
             "damage_type": "pierce",
-            "mvt": 720,
+            "mvt": 750,
             "gadget_cd": {
                 "1": 20,
                 "2": 15
@@ -2837,7 +2837,7 @@
             "full_damage": 3480,
             "ammo": 3,
             "damage_type": "spread",
-            "mvt": 820,
+            "mvt": 855,
             "gadget_cd": {
                 "1": 16,
                 "2": 10
@@ -2915,7 +2915,7 @@
             "full_damage": 2240,
             "ammo": 1,
             "damage_type": "single",
-            "mvt": 620,
+            "mvt": 630,
             "gadget_cd": {
                 "1": 16,
                 "2": 10
@@ -2949,7 +2949,7 @@
             "full_damage": 3200,
             "ammo": 3,
             "damage_type": "pierce",
-            "mvt": 770,
+            "mvt": 800,
             "gadget_cd": {
                 "1": 17,
                 "2": 11
@@ -3024,14 +3024,14 @@
             "gender": "female",
             "hp": 6000,
             "hitbox": 120,
-            "buffies": false,
+            "buffies": true,
             "passive_ability": false,
             "projectiles": 1,
             "damage_per_projectile": 2800,
             "full_damage": 2800,
             "ammo": 3,
             "damage_type": "single",
-            "mvt": 720,
+            "mvt": 750,
             "gadget_cd": {
                 "1": 13,
                 "2": 16
@@ -3109,11 +3109,11 @@
             "buffies": false,
             "passive_ability": false,
             "projectiles": 1,
-            "damage_per_projectile": 3000,
-            "full_damage": 3000,
+            "damage_per_projectile": 2720,
+            "full_damage": 2720,
             "ammo": 3,
             "damage_type": "single",
-            "mvt": 720,
+            "mvt": 750,
             "gadget_cd": {
                 "1": 16,
                 "2": 10
@@ -3181,7 +3181,7 @@
         "Icon": "hank/pin.png",
         "Stats": {
             "gender": "male",
-            "hp": 10400,
+            "hp": 12000,
             "hitbox": 145,
             "buffies": false,
             "passive_ability": true,
@@ -3190,7 +3190,7 @@
             "full_damage": 4200,
             "ammo": 1,
             "damage_type": "splash",
-            "mvt": 720,
+            "mvt": 750,
             "gadget_cd": {
                 "1": 11,
                 "2": 18
@@ -3267,7 +3267,7 @@
             "full_damage": 3360,
             "ammo": 3,
             "damage_type": "spread",
-            "mvt": 720,
+            "mvt": 750,
             "gadget_cd": {
                 "1": 15,
                 "2": 11
@@ -3345,7 +3345,7 @@
             "full_damage": 2800,
             "ammo": 3,
             "damage_type": "splash",
-            "mvt": 770,
+            "mvt": 800,
             "gadget_cd": {
                 "1": 12,
                 "2": 17
@@ -3429,7 +3429,7 @@
             "full_damage": 4000,
             "ammo": 1,
             "damage_type": "single",
-            "mvt": 820,
+            "mvt": 855,
             "gadget_cd": {
                 "1": 18,
                 "2": 18
@@ -3505,17 +3505,17 @@
             "gender": "male",
             "hp": 5200,
             "hitbox": 120,
-            "buffies": false,
+            "buffies": true,
             "passive_ability": true,
             "projectiles": 1,
             "damage_per_projectile": 1320,
             "full_damage": 7920,
             "ammo": 3,
             "damage_type": "splash",
-            "mvt": 720,
+            "mvt": 750,
             "gadget_cd": {
                 "1": 17,
-                "2": 12
+                "2": 22
             },
             "ult_charge": 1.5,
             "hc_multiplier": 40,
@@ -3581,21 +3581,21 @@
         "Icon": "shade/pin.png",
         "Stats": {
             "gender": "male",
-            "hp": 7400,
+            "hp": 6800,
             "hitbox": 120,
-            "buffies": false,
+            "buffies": true,
             "passive_ability": true,
             "projectiles": 1,
             "damage_per_projectile": 1600,
             "full_damage": 3200,
             "ammo": 3,
             "damage_type": "splash",
-            "mvt": 820,
+            "mvt": 855,
             "gadget_cd": {
-                "1": 15,
-                "2": 9
+                "1": 20,
+                "2": 24
             },
-            "ult_charge": 5,
+            "ult_charge": 6,
             "hc_multiplier": 34,
             "class": "assassin",
             "rarity": "epic",
@@ -3652,7 +3652,7 @@
             "full_damage": 2520,
             "ammo": 3,
             "damage_type": "single",
-            "mvt": 720,
+            "mvt": 750,
             "gadget_cd": {
                 "1": 22,
                 "2": 20
@@ -3734,12 +3734,12 @@
             "full_damage": 2800,
             "ammo": 3,
             "damage_type": "splash",
-            "mvt": 770,
+            "mvt": 800,
             "gadget_cd": {
                 "1": 7,
                 "2": 16
             },
-            "ult_charge": 5,
+            "ult_charge": 4,
             "hc_multiplier": 35,
             "class": "tank",
             "rarity": "epic",
@@ -3821,7 +3821,7 @@
             "full_damage": 2960,
             "ammo": 2,
             "damage_type": "splash",
-            "mvt": 1700,
+            "mvt": 1635,
             "gadget_cd": {
                 "1": 15,
                 "2": 20
@@ -3834,7 +3834,7 @@
             "range": 0,
             "reload_speed": 2.2,
             "release": 2026,
-            "nb_skins": 2
+            "nb_skins": 4
         },
         "Gears" : {
             "1": "bolt/gd1.png",
@@ -3904,7 +3904,7 @@
             "full_damage": 2000,
             "ammo": 3,
             "damage_type": "splash",
-            "mvt": 820,
+            "mvt": 855,
             "gadget_cd": {
                 "1": 18,
                 "2": 24
@@ -3917,7 +3917,7 @@
             "range": 2.67,
             "reload_speed": 2.4,
             "release": 2017,
-            "nb_skins": 24
+            "nb_skins": 25
         },
         "Gears" : {
             "1": "mortis/gd1.png",
@@ -3986,7 +3986,7 @@
             "full_damage": 2880,
             "ammo": 3,
             "damage_type": "pierce",
-            "mvt": 720,
+            "mvt": 750,
             "gadget_cd": {
                 "1": 20,
                 "2": 17
@@ -4041,7 +4041,7 @@
             "full_damage": 2000,
             "ammo": 3,
             "damage_type": "spread",
-            "mvt": 720,
+            "mvt": 750,
             "gadget_cd": {
                 "1": 20,
                 "2": 20
@@ -4098,10 +4098,10 @@
             "full_damage": 2560,
             "ammo": 4,
             "damage_type": "spread",
-            "mvt": 820,
+            "mvt": 855,
             "gadget_cd": {
-                "1": 15,
-                "2": 15
+                "1": 18,
+                "2": 24
             },
             "ult_charge": 4,
             "hc_multiplier": 45,
@@ -4111,7 +4111,7 @@
             "range": 8.33,
             "reload_speed": 1.3,
             "release": 2019,
-            "nb_skins": 11
+            "nb_skins": 12
         },
         "Gears" : {
             "1": "max/gd1.png",
@@ -4170,17 +4170,17 @@
             "gender": "male",
             "hp": 7400,
             "hitbox": 120,
-            "buffies": false,
+            "buffies": true,
             "passive_ability": false,
             "projectiles": 1,
             "damage_per_projectile": 1520,
             "full_damage": 3040,
             "ammo": 3,
             "damage_type": "splash",
-            "mvt": 720,
+            "mvt": 750,
             "gadget_cd": {
                 "1": 17,
-                "2": 17
+                "2": 26
             },
             "ult_charge": 4,
             "hc_multiplier": 30,
@@ -4233,7 +4233,7 @@
             "full_damage": 2200,
             "ammo": 3,
             "damage_type": "splash",
-            "mvt": 720,
+            "mvt": 750,
             "gadget_cd": {
                 "1": 9,
                 "2": 15
@@ -4246,7 +4246,7 @@
             "range": 5,
             "reload_speed": 1.5,
             "release": 2020,
-            "nb_skins": 10
+            "nb_skins": 11
         },
         "Gears" : {
             "1": "sprout/gd1.png",
@@ -4303,17 +4303,17 @@
             "gender": "male",
             "hp": 7000,
             "hitbox": 120,
-            "buffies": false,
+            "buffies": true,
             "passive_ability": false,
             "projectiles": 3,
             "damage_per_projectile": 880,
             "full_damage": 2640,
             "ammo": 3,
             "damage_type": "spread",
-            "mvt": 720,
+            "mvt": 750,
             "gadget_cd": {
                 "1": 18,
-                "2": 18
+                "2": 24
             },
             "ult_charge": 3,
             "hc_multiplier": 30,
@@ -4388,7 +4388,7 @@
             "full_damage": 2280,
             "ammo": 3,
             "damage_type": "single",
-            "mvt": 720,
+            "mvt": 750,
             "gadget_cd": {
                 "1": 17,
                 "2": 0
@@ -4401,7 +4401,7 @@
             "range": 10,
             "reload_speed": 1.45,
             "release": 2020,
-            "nb_skins": 9
+            "nb_skins": 12
         },
         "Gears" : {
             "1": "byron/gd1.png",
@@ -4470,12 +4470,12 @@
             "full_damage": 2400,
             "ammo": 3,
             "damage_type": "spread",
-            "mvt": 720,
+            "mvt": 750,
             "gadget_cd": {
                 "1": 16,
                 "2": 15
             },
-            "ult_charge": 3.5,
+            "ult_charge": 4.5,
             "hc_multiplier": 35,
             "class": "support",
             "rarity": "mythic",
@@ -4553,11 +4553,11 @@
             "buffies": false,
             "passive_ability": false,
             "projectiles": 1,
-            "damage_per_projectile": 2320,
-            "full_damage": 2320,
+            "damage_per_projectile": 2560,
+            "full_damage": 2560,
             "ammo": 3,
             "damage_type": "splash",
-            "mvt": 720,
+            "mvt": 750,
             "gadget_cd": {
                 "1": 14,
                 "2": 20
@@ -4570,7 +4570,7 @@
             "range": 7.67,
             "reload_speed": 2.1,
             "release": 2021,
-            "nb_skins": 11
+            "nb_skins": 14
         },
         "Gears" : {
             "1": "squeak/gd1.png",
@@ -4613,7 +4613,7 @@
             "full_damage": 4200,
             "ammo": 3,
             "damage_type": "pierce",
-            "mvt": 770,
+            "mvt": 800,
             "gadget_cd": {
                 "1": 18,
                 "2": 20
@@ -4626,7 +4626,7 @@
             "range": 2.67,
             "reload_speed": 1,
             "release": 2021,
-            "nb_skins": 17
+            "nb_skins": 18
         },
         "Gears" : {
             "1": "buzz/gd1.png",
@@ -4690,7 +4690,7 @@
             "full_damage": 2720,
             "ammo": 3,
             "damage_type": "single",
-            "mvt": 770,
+            "mvt": 800,
             "gadget_cd": {
                 "1": 15,
                 "2": 15
@@ -4772,7 +4772,7 @@
             "full_damage": 3120,
             "ammo": 3,
             "damage_type": "spread",
-            "mvt": 720,
+            "mvt": 750,
             "gadget_cd": {
                 "1": 17,
                 "2": 11
@@ -4846,16 +4846,16 @@
             "buffies": false,
             "passive_ability": false,
             "projectiles": 1,
-            "damage_per_projectile": 2000,
-            "full_damage": 2000,
+            "damage_per_projectile": 2200,
+            "full_damage": 2200,
             "ammo": 3,
             "damage_type": "pierce",
-            "mvt": 720,
+            "mvt": 750,
             "gadget_cd": {
                 "1": 20,
                 "2": 16
             },
-            "ult_charge": 6,
+            "ult_charge": 5,
             "hc_multiplier": 40,
             "class": "marksman",
             "rarity": "mythic",
@@ -4934,7 +4934,7 @@
             "full_damage": 3000,
             "ammo": 3,
             "damage_type": "spread",
-            "mvt": 720,
+            "mvt": 750,
             "gadget_cd": {
                 "1": 11,
                 "2": 17
@@ -4991,7 +4991,7 @@
             "full_damage": 2760,
             "ammo": 3,
             "damage_type": "pierce",
-            "mvt": 770,
+            "mvt": 800,
             "gadget_cd": {
                 "1": 16,
                 "2": 17
@@ -5069,7 +5069,7 @@
             "full_damage": 2560,
             "ammo": 3,
             "damage_type": "single",
-            "mvt": 720,
+            "mvt": 750,
             "gadget_cd": {
                 "1": 23,
                 "2": 14
@@ -5082,7 +5082,7 @@
             "range": 9,
             "reload_speed": 1.4,
             "release": 2022,
-            "nb_skins": 8
+            "nb_skins": 9
         },
         "Gears" : {
             "1": "gray/gd1.png",
@@ -5131,7 +5131,7 @@
             "full_damage": 1400,
             "ammo": 3,
             "damage_type": "single",
-            "mvt": 720,
+            "mvt": 750,
             "gadget_cd": {
                 "1": 20,
                 "2": 15
@@ -5210,7 +5210,7 @@
             "full_damage": 4960,
             "ammo": 3,
             "damage_type": "splash",
-            "mvt": 820,
+            "mvt": 855,
             "gadget_cd": {
                 "1": 20,
                 "2": 15
@@ -5235,7 +5235,7 @@
         "Icon": "willow/pin.png",
         "Stats": {
             "gender": "female",
-            "hp": 6600,
+            "hp": 7200,
             "hitbox": 120,
             "buffies": false,
             "passive_ability": false,
@@ -5244,7 +5244,7 @@
             "full_damage": 2400,
             "ammo": 3,
             "damage_type": "splash",
-            "mvt": 720,
+            "mvt": 750,
             "gadget_cd": {
                 "1": 13,
                 "2": 16
@@ -5255,7 +5255,7 @@
             "rarity": "mythic",
             "world": "haunted_haven",
             "range": 7.33,
-            "reload_speed": 2,
+            "reload_speed": 1.8,
             "release": 2023,
             "nb_skins": 7
         },
@@ -5322,7 +5322,7 @@
             "full_damage": 2400,
             "ammo": 3,
             "damage_type": "splash",
-            "mvt": 770,
+            "mvt": 800,
             "gadget_cd": {
                 "1": 15,
                 "2": 15
@@ -5335,7 +5335,7 @@
             "range": 3.33,
             "reload_speed": 1.5,
             "release": 2023,
-            "nb_skins": 7
+            "nb_skins": 8
         },
         "Gears" : {
             "1": "doug/gd1.png",
@@ -5396,27 +5396,27 @@
         "Icon": "chuck/pin.png",
         "Stats": {
             "gender": "male",
-            "hp": 9400,
+            "hp": 8800,
             "hitbox": 145,
-            "buffies": false,
+            "buffies": true,
             "passive_ability": true,
             "projectiles": 3,
             "damage_per_projectile": 1080,
             "full_damage": 3240,
             "ammo": 3,
             "damage_type": "pierce",
-            "mvt": 770,
+            "mvt": 800,
             "gadget_cd": {
                 "1": 10,
                 "2": 17
             },
-            "ult_charge": 2.67,
+            "ult_charge": 1.67,
             "hc_multiplier": 30,
             "class": "controller",
             "rarity": "mythic",
             "world": "haunted_haven",
-            "range": 6.67,
-            "reload_speed": 2,
+            "range": 6,
+            "reload_speed": 1.8,
             "release": 2023,
             "nb_skins": 6
         },
@@ -5428,9 +5428,9 @@
             "5": "chuck/hc.png"
         },
         "Fact": [
-            "*Brawler* is the stronger brawler in heist but one of the worst in other game modes.",
-            "Like Kaze, *Brawler* can steal ammo with the super.",
-            "Every games with *Brawler* can be separate in two times : setup and then keep attacking, because death become almost meaningless."
+            "*Brawler* was on of the stronger brawler in heist while being one of the worst in other game modes.",
+            "Like Kaze, *Brawler* can steal ammo with the super and Starr Power.",
+            "Every games with *Brawler* can be separate in two phases : setup and then keep attacking, because death become almost meaningless."
         ],
         "Voicelines": [
             {
@@ -5483,7 +5483,7 @@
             "full_damage": 1600,
             "ammo": 1,
             "damage_type": "single",
-            "mvt": 720,
+            "mvt": 750,
             "gadget_cd": {
                 "1": 20,
                 "2": 15
@@ -5560,7 +5560,7 @@
             "full_damage": 2280,
             "ammo": 3,
             "damage_type": "splash",
-            "mvt": 820,
+            "mvt": 855,
             "gadget_cd": {
                 "1": 15,
                 "2": 14
@@ -5640,18 +5640,18 @@
         "Icon": "melodie/pin.png",
         "Stats": {
             "gender": "female",
-            "hp": 7600,
+            "hp": 8000,
             "hitbox": 120,
             "buffies": false,
             "passive_ability": false,
             "projectiles": 1,
-            "damage_per_projectile": 920,
-            "full_damage": 920,
+            "damage_per_projectile": 1000,
+            "full_damage": 1000,
             "ammo": 3,
             "damage_type": "single",
-            "mvt": 720,
+            "mvt": 750,
             "gadget_cd": {
-                "1": 14,
+                "1": 10,
                 "2": 19
             },
             "ult_charge": 5,
@@ -5727,7 +5727,7 @@
             "full_damage": 2120,
             "ammo": 2,
             "damage_type": "pierce",
-            "mvt": 820,
+            "mvt": 855,
             "gadget_cd": {
                 "1": 22,
                 "2": 10
@@ -5740,7 +5740,7 @@
             "range": 2,
             "reload_speed": 0.8,
             "release": 2024,
-            "nb_skins": 9
+            "nb_skins": 10
         },
         "Gears" : {
             "1": "lily/gd1.png",
@@ -5790,7 +5790,7 @@
             "full_damage": 1400,
             "ammo": 3,
             "damage_type": "single",
-            "mvt": 720,
+            "mvt": 750,
             "gadget_cd": {
                 "1": 12,
                 "2": 13
@@ -5801,9 +5801,9 @@
             "rarity": "mythic",
             "world": "water_land",
             "range": 7.67,
-            "reload_speed": 2,
+            "reload_speed": 1.8,
             "release": 2024,
-            "nb_skins": 5
+            "nb_skins": 6
         },
         "Gears" : {
             "1": "clancy/gd1.png",
@@ -5868,7 +5868,7 @@
             "full_damage": 5000,
             "ammo": 3,
             "damage_type": "spread",
-            "mvt": 770,
+            "mvt": 800,
             "gadget_cd": {
                 "1": 13,
                 "2": 16
@@ -5881,7 +5881,7 @@
             "range": 7.67,
             "reload_speed": 1.5,
             "release": 2024,
-            "nb_skins": 5
+            "nb_skins": 6
         },
         "Gears" : {
             "1": "moe/base/gd1.png",
@@ -5972,7 +5972,7 @@
         "Icon": "juju/pin.png",
         "Stats": {
             "gender": "female",
-            "hp": 6200,
+            "hp": 7000,
             "hitbox": 120,
             "buffies": false,
             "passive_ability": true,
@@ -5981,7 +5981,7 @@
             "full_damage": 2000,
             "ammo": 3,
             "damage_type": "splash",
-            "mvt": 720,
+            "mvt": 750,
             "gadget_cd": {
                 "1": 14,
                 "2": 17
@@ -6055,11 +6055,11 @@
             "buffies": false,
             "passive_ability": true,
             "projectiles": 1,
-            "damage_per_projectile": 1800,
-            "full_damage": 1800,
+            "damage_per_projectile": 2000,
+            "full_damage": 2000,
             "ammo": 3,
             "damage_type": "pierce",
-            "mvt": 770,
+            "mvt": 800,
             "gadget_cd": {
                 "1": 20,
                 "2": 18
@@ -6136,7 +6136,7 @@
             "full_damage": 2700,
             "ammo": 3,
             "damage_type": "spread",
-            "mvt": 770,
+            "mvt": 800,
             "gadget_cd": {
                 "1": 18,
                 "2": 17
@@ -6224,7 +6224,7 @@
             "full_damage": 1200,
             "ammo": 2,
             "damage_type": "pierce",
-            "mvt": 720,
+            "mvt": 750,
             "gadget_cd": {
                 "1": 14,
                 "2": 23
@@ -6312,7 +6312,7 @@
             "full_damage": 1700,
             "ammo": 3,
             "damage_type": "pierce",
-            "mvt": 770,
+            "mvt": 800,
             "gadget_cd": {
                 "1": 15,
                 "2": 12
@@ -6396,7 +6396,7 @@
             "full_damage": 2600,
             "ammo": 3,
             "damage_type": "splash",
-            "mvt": 770,
+            "mvt": 800,
             "gadget_cd": {
                 "1": 10,
                 "2": 17
@@ -6409,7 +6409,7 @@
             "range": 2.33,
             "reload_speed": 2.1,
             "release": 2025,
-            "nb_skins": 6
+            "nb_skins": 7
         },
         "Gears" : {
             "1": "alli/gd1.png",
@@ -6478,7 +6478,7 @@
             "full_damage": 1600,
             "ammo": 3,
             "damage_type": "single",
-            "mvt": 770,
+            "mvt": 800,
             "gadget_cd": {
                 "1": 22,
                 "2": 22
@@ -6556,16 +6556,16 @@
             "buffies": false,
             "passive_ability": false,
             "projectiles": 1,
-            "damage_per_projectile": 1900,
-            "full_damage": 1900,
+            "damage_per_projectile": 2100,
+            "full_damage": 2100,
             "ammo": 3,
             "damage_type": "splash",
-            "mvt": 770,
+            "mvt": 800,
             "gadget_cd": {
                 "1": 17,
                 "2": 13
             },
-            "ult_charge": 6,
+            "ult_charge": 5,
             "hc_multiplier": 35,
             "class": "controller",
             "rarity": "mythic",
@@ -6648,7 +6648,7 @@
             "full_damage": 1200,
             "ammo": 10,
             "damage_type": "splash",
-            "mvt": 820,
+            "mvt": 855,
             "gadget_cd": {
                 "1": 18,
                 "2": 15
@@ -6730,7 +6730,7 @@
             "full_damage": 560,
             "ammo": 3,
             "damage_type": "single",
-            "mvt": 770,
+            "mvt": 800,
             "gadget_cd": {
                 "1": 17,
                 "2": 13
@@ -6813,7 +6813,7 @@
             "full_damage": 2600,
             "ammo": 1,
             "damage_type": "single",
-            "mvt": 770,
+            "mvt": 800,
             "gadget_cd": {
                 "1": 17,
                 "2": 20
@@ -6900,7 +6900,7 @@
             "full_damage": 1400,
             "ammo": 3,
             "damage_type": "pierce",
-            "mvt": 770,
+            "mvt": 800,
             "gadget_cd": {
                 "1": 15,
                 "2": 20
@@ -6982,7 +6982,7 @@
             "full_damage": 1920,
             "ammo": 3,
             "damage_type": "pierce",
-            "mvt": 820,
+            "mvt": 855,
             "gadget_cd": {
                 "1": 20,
                 "2": 20
@@ -6995,7 +6995,7 @@
             "range": 5.67,
             "reload_speed": 1.6,
             "release": 2026,
-            "nb_skins": 3
+            "nb_skins": 4
         },
         "Gears" : {
             "1": "starr/base/gd1.png",
@@ -7077,13 +7077,241 @@
             "range": 3.67,
             "reload_speed": 0.7,
             "release": 2026,
-            "nb_skins": 3
+            "nb_skins": 4
         },
         "Images": {
             "attack": "starr/trans/atk.png",
             "ultimate": "starr/trans/ult.png",
             "order": false
         }
+    },
+    "Wendy": {
+        "Icon": "wendy/pin.png",
+        "Stats": {
+            "gender": "female",
+            "hp": 5000,
+            "hitbox": 120,
+            "buffies": false,
+            "passive_ability": true,
+            "projectiles": 1,
+            "damage_per_projectile": 1600,
+            "full_damage": 1600,
+            "ammo": 3,
+            "damage_type": "single",
+            "mvt": 800,
+            "gadget_cd": {
+                "1": 18,
+                "2": 18
+            },
+            "ult_charge": 6,
+            "hc_multiplier": 30,
+            "class": "support",
+            "rarity": "mythic",
+            "world": "chronotrap",
+            "range": 8,
+            "reload_speed": 1.45,
+            "release": 2026,
+            "nb_skins": 3
+        },
+        "Gears" : {
+            "1": "wendy/gd1.png",
+            "2": "wendy/gd2.png",
+            "3": "wendy/sp1.png",
+            "4": "wendy/sp2.png",
+            "5": "wendy/hc.png"
+        },
+        "Fact": [
+            "*Brawler* once had the lowest amount of flat HP in the game.",
+            "Like Shade and Alli *Brawler* have 2 passive abilities",
+            "When released, *Brawler* was unkillable due to the amount of shields."
+        ],
+        "Voicelines": [
+            {
+                "text": "Groovy boots and solid roots!",
+                "audio": "wendy/boots.mp3"
+            },
+            {
+                "text": "NPC energy emission, net zero.",
+                "audio": "wendy/npc.mp3"
+            },
+            {
+                "text": "Join the shield train!",
+                "audio": "wendy/shield.mp3"
+            },
+            {
+                "text": "Low-key feeling groovy.",
+                "audio": "wendy/groovy.mp3"
+            },
+            {
+                "text": "Windstock's online, and ready to rock!",
+                "audio": "wendy/online.mp3"
+            }
+        ],
+        "Images": {
+            "attack": "wendy/atk.png",
+            "ultimate": "wendy/ult.png",
+            "order": false
+        },
+        "Emojis": [
+            "🪐",
+            "🧲",
+            "🔭",
+            "🌌",
+            "3️⃣",
+            "👁️"
+        ],
+        "Model": {},
+        "Weapon": {}
+    },
+    "Cosmo": {
+        "Icon": "cosmo/pin.png",
+        "Stats": {
+            "gender": "male",
+            "hp": 7200,
+            "hitbox": 120,
+            "buffies": false,
+            "passive_ability": false,
+            "projectiles": 2,
+            "damage_per_projectile": 2000,
+            "full_damage": 6000,
+            "ammo": 3,
+            "damage_type": "spread",
+            "mvt": 750,
+            "gadget_cd": {
+                "1": 14,
+                "2": 24
+            },
+            "ult_charge": 2.33,
+            "hc_multiplier": 40,
+            "class": "controller",
+            "rarity": "mythic",
+            "world": "unknown",
+            "range": 9,
+            "reload_speed": 2,
+            "release": 2026,
+            "nb_skins": 3
+        },
+        "Gears" : {
+            "1": "cosmo/gd1.png",
+            "2": "cosmo/gd2.png",
+            "3": "cosmo/sp1.png",
+            "4": "cosmo/sp2.png",
+            "5": "cosmo/hc.png"
+        },
+        "Fact": [
+            "Like Tick, *Brawler*'s attack pattern is alway the same.",
+            "*Brawler* is the first brawler to intruduce an effect preventing ennemies from doing any movement abilities"
+        ],
+        "Voicelines": [
+            {
+                "text": "Alright, let the data collecting begin.",
+                "audio": "cosmo/data.mp3"
+            },
+            {
+                "text": "The stars might actually be on our side!",
+                "audio": "cosmo/star.mp3"
+            },
+            {
+                "text": "ou, unpleasant physical anomaly detected.",
+                "audio": "cosmo/anomaly.mp3"
+            },
+            {
+                "text": "The equation doesn't balance!",
+                "audio": "cosmo/equation.mp3"
+            },
+            {
+                "text": "Magnetic mayhem!",
+                "audio": "cosmo/mag.mp3"
+            }
+        ],
+        "Images": {
+            "attack": "cosmo/atk.png",
+            "ultimate": "cosmo/ult.png",
+            "order": false
+        },
+        "Emojis": [
+            "🪐",
+            "🧲",
+            "🔭",
+            "🌌",
+            "3️⃣",
+            "👁️"
+        ],
+        "Model": {},
+        "Weapon": {}
+    },
+    "Vince": {
+        "Icon": "vince/pin.png",
+        "Stats": {
+            "gender": "male",
+            "hp": 6800,
+            "hitbox": 120,
+            "buffies": false,
+            "passive_ability": true,
+            "projectiles": 1,
+            "damage_per_projectile": 2200,
+            "full_damage": 2200,
+            "ammo": 3,
+            "damage_type": "single",
+            "mvt": 750,
+            "gadget_cd": {
+                "1": 15,
+                "2": 13
+            },
+            "ult_charge": 4,
+            "hc_multiplier": 30,
+            "class": "damage_dealer",
+            "rarity": "mythic",
+            "world": "creepsville",
+            "range": 8.33,
+            "reload_speed": 1.45,
+            "release": 2026,
+            "nb_skins": 3
+        },
+        "Gears" : {
+            "1": "vince/gd1.png",
+            "2": "vince/gd2.png",
+            "3": "vince/sp1.png",
+            "4": "vince/sp2.png",
+            "5": "vince/hc.png"
+        },
+        "Fact": [
+            "*Brawler* once had the lowest amount of flat HP in the game.",
+            "Like Shade and Alli *Brawler* have 2 passive abilities",
+            "When released, *Brawler* was unkillable due to the amount of shields."
+        ],
+        "Voicelines": [
+            {
+                "text": "Welcome to Creepy Café.",
+                "audio": "vince/cafe.mp3"
+            },
+            {
+                "text": "Fly on the wings of love.",
+                "audio": "vince/fly.mp3"
+            },
+            {
+                "text": "King of crawlies!",
+                "audio": "vince/crawl.mp3"
+            },
+            {
+                "text": "Bug Stars? Oh, yes, please.",
+                "audio": "vince/bug.mp3"
+            }
+        ],
+        "Images": {
+            "attack": "vince/atk.png",
+            "ultimate": "vince/ult.png",
+            "order": false
+        },
+        "Emojis": [
+            "🐛",
+            "☕",
+            "🦋",
+            "🪳",
+            "🟩"
+        ],
+        "Model": {},
+        "Weapon": {}
     },
     "Crow": {
         "Aliases": ["Caw Caw"],
@@ -7099,7 +7327,7 @@
             "full_damage": 2400,
             "ammo": 3,
             "damage_type": "spread",
-            "mvt": 820,
+            "mvt": 855,
             "gadget_cd": {
                 "1": 20,
                 "2": 17
@@ -7176,7 +7404,7 @@
             "full_damage": 3240,
             "ammo": 3,
             "damage_type": "spread",
-            "mvt": 720,
+            "mvt": 750,
             "gadget_cd": {
                 "1": 17,
                 "2": 20
@@ -7238,7 +7466,7 @@
             "full_damage": 3840,
             "ammo": 3,
             "damage_type": "spread",
-            "mvt": 820,
+            "mvt": 855,
             "gadget_cd": {
                 "1": 13,
                 "2": 20
@@ -7251,7 +7479,7 @@
             "range": 9.67,
             "reload_speed": 1.9,
             "release": 2018,
-            "nb_skins": 20
+            "nb_skins": 21
         },
         "Gears" : {
             "1": "leon/gd1.png",
@@ -7319,7 +7547,7 @@
             "full_damage": 1800,
             "ammo": 3,
             "damage_type": "pierce",
-            "mvt": 770,
+            "mvt": 800,
             "gadget_cd": {
                 "1": 11,
                 "2": 18
@@ -7398,10 +7626,10 @@
             "full_damage": 2360,
             "ammo": 3,
             "damage_type": "single",
-            "mvt": 680,
+            "mvt": 705,
             "gadget_cd": {
                 "1": 15,
-                "2": 22
+                "2": 18
             },
             "ult_charge": 3,
             "hc_multiplier": 20,
@@ -7423,7 +7651,7 @@
         "Fact": [
             "Like Mina, *Brawler* have 3 different range values.",
             "*Brawler*'s first Gadget was once a teleport, but the kit was later reworked to make other Gadgets viable.",
-            "*Brawler*'s star power once got nerfed but the mechanic came back on the hypercharge effect."
+            "*Brawler*'s star power once got nerfed but the mechanic came back on the hypercharge effect, then it was removed again."
         ],
         "Voicelines": [
             {
@@ -7474,17 +7702,17 @@
             "gender": "female",
             "hp": 6800,
             "hitbox": 120,
-            "buffies": false,
+            "buffies": true,
             "passive_ability": false,
             "projectiles": 10,
-            "damage_per_projectile": 420,
-            "full_damage": 4200,
+            "damage_per_projectile": 360,
+            "full_damage": 3600,
             "ammo": 40,
             "damage_type": "pierce",
-            "mvt": 720,
+            "mvt": 750,
             "gadget_cd": {
-                "1": 15,
-                "2": 14
+                "1": 28,
+                "2": 20
             },
             "ult_charge": 2.4,
             "hc_multiplier": 30,
@@ -7492,7 +7720,7 @@
             "rarity": "legendary",
             "world": "mystic_mountain",
             "range": 8.33,
-            "reload_speed": 0.22,
+            "reload_speed": 0.235,
             "release": 2020,
             "nb_skins": 10
         },
@@ -7558,10 +7786,10 @@
             "full_damage": 4800,
             "ammo": 3,
             "damage_type": "spread",
-            "mvt": 720,
+            "mvt": 750,
             "gadget_cd": {
                 "1": 17,
-                "2": 22
+                "2": 25
             },
             "ult_charge": 0.94,
             "hc_multiplier": 35,
@@ -7571,7 +7799,7 @@
             "range": 7.33,
             "reload_speed": 1.1,
             "release": 2021,
-            "nb_skins": 9
+            "nb_skins": 12
         },
         "Gears" : {
             "1": "meg/mecha/gd1.png",
@@ -7614,7 +7842,7 @@
             "full_damage": 1200,
             "ammo": 3,
             "damage_type": "spread",
-            "mvt": 820,
+            "mvt": 855,
             "gadget_cd": {
                 "1": 17,
                 "2": 19
@@ -7663,17 +7891,17 @@
             "gender": "male",
             "hp": 7600,
             "hitbox": 120,
-            "buffies": false,
+            "buffies": true,
             "passive_ability": true,
             "projectiles": 4,
             "damage_per_projectile": 1340,
             "full_damage": 5360,
             "ammo": 3,
             "damage_type": "spread",
-            "mvt": 770,
+            "mvt": 800,
             "gadget_cd": {
-                "1": 12,
-                "2": 15
+                "1": 22,
+                "2": 17
             },
             "ult_charge": 1.75,
             "hc_multiplier": 25,
@@ -7743,7 +7971,7 @@
             "full_damage": 3200,
             "ammo": 3,
             "damage_type": "spread",
-            "mvt": 820,
+            "mvt": 855,
             "gadget_cd": {
                 "1": 18,
                 "2": 18
@@ -7822,7 +8050,7 @@
             "full_damage": 2000,
             "ammo": 3,
             "damage_type": "pierce",
-            "mvt": 820,
+            "mvt": 855,
             "gadget_cd": {
                 "1": 23,
                 "2": 15
@@ -7835,7 +8063,7 @@
             "range": 3.67,
             "reload_speed": 0.8,
             "release": 2024,
-            "nb_skins": 15
+            "nb_skins": 16
         },
         "Gears" : {
             "1": "kit/base/gd1.png",
@@ -7899,7 +8127,7 @@
             "full_damage": 3200,
             "ammo": 3,
             "damage_type": "splash",
-            "mvt": 820,
+            "mvt": 855,
             "gadget_cd": {
                 "1": 23,
                 "2": 15
@@ -7933,7 +8161,7 @@
             "full_damage": 2800,
             "ammo": 3,
             "damage_type": "pierce",
-            "mvt": 720,
+            "mvt": 750,
             "gadget_cd": {
                 "1": 11,
                 "2": 22
@@ -7946,7 +8174,7 @@
             "range": 4,
             "reload_speed": 1,
             "release": 2024,
-            "nb_skins": 6
+            "nb_skins": 9
         },
         "Gears" : {
             "1": "draco/base/gd1.png",
@@ -8011,8 +8239,8 @@
             "buffies": false,
             "passive_ability": true,
             "projectiles": 16,
-            "damage_per_projectile": 140,
-            "full_damage": 2240,
+            "damage_per_projectile": 152,
+            "full_damage": 2432,
             "ammo": 40,
             "damage_type": "spread",
             "mvt": 828,
@@ -8049,7 +8277,7 @@
             "full_damage": 1500,
             "ammo": 3,
             "damage_type": "pierce",
-            "mvt": 820,
+            "mvt": 855,
             "gadget_cd": {
                 "1": 15,
                 "2": 17
@@ -8062,7 +8290,7 @@
             "range": 2.67,
             "reload_speed": 1,
             "release": 2024,
-            "nb_skins": 11
+            "nb_skins": 12
         },
         "Gears" : {
             "1": "kenji/gd1.png",
@@ -8131,7 +8359,7 @@
             "full_damage": 1900,
             "ammo": 3,
             "damage_type": "single",
-            "mvt": 720,
+            "mvt": 750,
             "gadget_cd": {
                 "1": 22,
                 "2": 18
@@ -8205,6 +8433,139 @@
             "3": "pierce/3.png" 
         }
     },
+    "Nori": {
+        "Icon": "nori/pin.png",
+        "Stats": {
+            "gender": "male",
+            "hp": 7000,
+            "hitbox": 120,
+            "buffies": false,
+            "passive_ability": false,
+            "projectiles": 1,
+            "damage_per_projectile": 2000,
+            "full_damage": 2000,
+            "ammo": 1,
+            "damage_type": "splash",
+            "mvt": 855,
+            "gadget_cd": {
+                "1": 18,
+                "2": 20
+            },
+            "ult_charge": 5,
+            "hc_multiplier": 28,
+            "class": "assassin",
+            "rarity": "legendary",
+            "world": "chronotrap",
+            "range": 3.33,
+            "reload_speed": 0.1,
+            "release": 2026,
+            "nb_skins": 4
+        },
+        "Gears" : {
+            "1": "nori/gd1.png",
+            "2": "nori/gd2.png",
+            "3": "nori/sp1.png",
+            "4": "nori/sp2.png",
+            "5": "nori/hc.png"
+        },
+        "Fact": [
+            "*Brawler* has the best mobility in the game.",
+            "When using *Brawler*'s super you can be hit just before being invincible.",
+            "*Brawler* is the first to be born in Starr Park."
+        ],
+        "Voicelines": [
+            {
+                "text": "ママ パパ I got a big one!",
+                "audio": "nori/mama.mp3"
+            },
+            {
+                "text": "Gonna catch some Brawlers, for real!",
+                "audio": "nori/catch.mp3"
+            },
+            {
+                "text": "I might be a baby, but I know how to brawl!",
+                "audio": "nori/baby.mp3"
+            },
+            {
+                "text": "Is that even legal!",
+                "audio": "nori/legal.mp3"
+            },
+            {
+                "text": "Diving in to catch a big one!",
+                "audio": "nori/big.mp3"
+            }
+        ],
+        "Images": {
+            "attack": "nori/atk.png",
+            "ultimate": "nori/ult.png",
+            "order": false
+        },
+        "Emojis": [
+            "🎣",
+            "👶",
+            "🍣",
+            "🪭",
+            "🐟",
+            "🌊"
+        ],
+        "Model": {},
+        "Weapon": {}
+    },
+    "Thunder frogs": {
+        "Icon": "frog/pin.png",
+        "Stats": {
+            "gender": "male",
+            "hp": 7000,
+            "hitbox": 120,
+            "buffies": false,
+            "passive_ability": true,
+            "projectiles": 1,
+            "damage_per_projectile": 960,
+            "full_damage": 960,
+            "ammo": 2,
+            "damage_type": "splash",
+            "mvt": 750,
+            "gadget_cd": {
+                "1": 13,
+                "2": 18
+            },
+            "ult_charge": 12,
+            "hc_multiplier": 34,
+            "class": "artillery",
+            "rarity": "legendary",
+            "world": "madevil_manor",
+            "range": 8.67,
+            "reload_speed": 0.1,
+            "release": 2026,
+            "nb_skins": 3
+        },
+        "Gears" : {
+            "1": "frog/gd1.png",
+            "2": "frog/gd2.png",
+            "3": "frog/sp1.png",
+            "4": "frog/sp2.png",
+            "5": "frog/hc.png"
+        },
+        "Fact": [
+            "*Brawler* have theoretically infinite range on main attack.",
+            "While Larry and Laurie are two persons, *Brawler* are three.",
+            "*Bralwer* is the thrower with the longest range on the main attack."
+        ],
+        "Images": {
+            "attack": "frog/atk.png",
+            "ultimate": "frog/ult.png",
+            "order": false
+        },
+        "Emojis": [
+            "🐸",
+            "⚡",
+            "3️⃣",
+            "🪄",
+            "🔺"
+        ],
+        "Model": {},
+        "Weapon": {}
+    },
     "Kaze (geisha)": {
         "Aliases": ["Geisha"],
         "Icon": "kaze/geisha/pin.png",
@@ -8219,7 +8580,7 @@
             "full_damage": 3000,
             "ammo": 3,
             "damage_type": "splash",
-            "mvt": 820,
+            "mvt": 855,
             "gadget_cd": {
                 "1": 6,
                 "2": 6
@@ -8303,7 +8664,7 @@
             "full_damage": 3000,
             "ammo": 3,
             "damage_type": "spread",
-            "mvt": 720,
+            "mvt": 750,
             "gadget_cd": {
                 "1": 6,
                 "2": 6
@@ -8369,7 +8730,7 @@
             "full_damage": 2400,
             "ammo": 3,
             "damage_type": "splash",
-            "mvt": 720,
+            "mvt": 750,
             "gadget_cd": {
                 "1": 20,
                 "2": 13

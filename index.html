@@ -674,7 +674,7 @@ function getDailyCols(){
 
 
 /* No-repeat windows per mode (in days) */
-const NO_REPEAT={classic:30,gear:30,fact:30,voiceline:30,emoji:30,image:30,weapon:7,model:10,map:7};
+const NO_REPEAT={classic:30,gear:30,fact:30,voiceline:30,emoji:30,image:30,weapon:5,model:20,map:15};
 
 function _buildPools(){
   const all=Object.keys(BRAWLERS);
@@ -752,8 +752,8 @@ function getDailyGearKey(){
 }
 
 function speedLabel(v){
-  if(v>=820)return'Very Fast';if(v===770)return'Fast';
-  if(v===720||v===680)return'Normal';if(v===650||v===620)return'Slow';return'Very Slow';
+  if(v>=850)return'Very Fast';if(v===800)return'Fast';
+  if(v===750||v===705)return'Normal';if(v===630)return'Slow';return'Very Slow';
 }
 function rangeLabel(v){if(v>9)return'Very Long';if(v>=7)return'Long';if(v>=4)return'Normal';return'Short'}
 function reloadLabel(v){
